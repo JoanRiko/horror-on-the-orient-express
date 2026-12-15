@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>John McAllister</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Georgia, serif;
+
+    background-image:url("../images/portada.jpg");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    color:#f0f0f0;
+}
+
+.overlay{
+    min-height:100vh;
+    background:rgba(0,0,0,0.75);
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:60px 0;
+}
+
+.top-section{
+
+    display:grid;
+
+    grid-template-columns:
+        350px 1fr;
+
+    gap:40px;
+
+    align-items:start;
+}
+
+.portrait{
+
+    border:2px solid #d0b36c;
+    border-radius:10px;
+
+    overflow:hidden;
+}
+
+.portrait img{
+
+    width:100%;
+    display:block;
+}
+
+.info-card{
+
+    background:rgba(20,20,20,0.80);
+
+    border:1px solid #555;
+
+    border-radius:10px;
+
+    padding:30px;
+}
+
+h1{
+
+    color:#e0d3a6;
+
+    margin-bottom:10px;
+
+    font-size:3rem;
+}
+
+.subtitle{
+
+    color:#cccccc;
+
+    font-style:italic;
+
+    margin-bottom:25px;
+}
+
+.section{
+
+    margin-top:35px;
+
+    background:rgba(20,20,20,0.80);
+
+    border:1px solid #555;
+
+    border-radius:10px;
+
+    padding:25px;
+}
+
+.section h2{
+
+    color:#e0d3a6;
+
+    margin-bottom:15px;
+}
+
+.stats{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(100px,1fr));
+
+    gap:15px;
+
+    margin-top:15px;
+}
+
+.stat{
+
+    background:rgba(0,0,0,0.35);
+
+    padding:10px;
+
+    text-align:center;
+
+    border-radius:6px;
+}
+
+.stat-name{
+
+    color:#cccccc;
+    font-size:0.9rem;
+}
+
+.stat-value{
+
+    font-size:1.4rem;
+    color:#e0d3a6;
+}
+
+.nav{
+
+    text-align:center;
+
+    margin-top:40px;
+}
+
+.nav a{
+
+    color:#e0d3a6;
+
+    text-decoration:none;
+
+    margin:0 15px;
+}
+
+.nav a:hover{
+
+    text-decoration:underline;
+}
+
+@media(max-width:900px){
+
+    .top-section{
+
+        grid-template-columns:1fr;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="container">
+
+<div class="top-section">
+
+<div class="portrait">
+
+<img src="../images/pj/mcduff.webp"
+     alt="Martin McDuff">
+
+</div>
+
+<div class="info-card">
+
+<h1>Martin McDuff</h1>
+
+<p class="subtitle">
+Professor adjunt de Paleontologia
+</p>
+
+<p>
+
+Escocès d'origen i veterà de la Gran Guerra.
+Va servir com a sergent de la 4th Brigade,
+Gordon's Brigade, de la 51st Highland Division.
+
+Després del conflicte va reprendre la seva
+carrera acadèmica fins a convertir-se en professor
+adjunt de Paleontologia a la Universitat de Londres.
+
+La seva extensa formació científica, el seu caràcter
+metòdic i la seva enorme curiositat intel·lectual
+el converteixen en una peça fonamental de qualsevol
+investigació complexa.
+
+</p>
+
+<div class="stats">
+
+<div class="stat"><div class="stat-name">FOR</div><div class="stat-value">50</div></div>
+<div class="stat"><div class="stat-name">CON</div><div class="stat-value">75</div></div>
+<div class="stat"><div class="stat-name">TAM</div><div class="stat-value">55</div></div>
+<div class="stat"><div class="stat-name">DES</div><div class="stat-value">55</div></div>
+<div class="stat"><div class="stat-name">APA</div><div class="stat-value">35</div></div>
+<div class="stat"><div class="stat-name">INT</div><div class="stat-value">85</div></div>
+<div class="stat"><div class="stat-name">POD</div><div class="stat-value">80</div></div>
+<div class="stat"><div class="stat-name">EDU</div><div class="stat-value">83</div></div>
+<div class="stat"><div class="stat-name">SAN</div><div class="stat-value">79</div></div>
+<div class="stat"><div class="stat-name">PV</div><div class="stat-value">26</div></div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>Dades personals</h2>
+
+<ul>
+<li>Edat: 35 anys</li>
+<li>Sexe: Masculí</li>
+<li>Lloc de naixement: Aberdeen</li>
+<li>Residència: Londres</li>
+<li>Jugador: Joan Manel</li>
+</ul>
+
+</div>
+
+<div class="section">
+
+<h2>Historial</h2>
+
+<p>
+
+Veterà de la Gran Guerra, va servir com a sergent
+a la 4th Brigade de la Gordon's Brigade,
+integrada a la prestigiosa 51st Highland Division.
+
+Finalitzat el conflicte, va orientar la seva vida
+cap a la recerca acadèmica. Actualment exerceix
+com a professor adjunt de Paleontologia a la
+Universitat de Londres, on compagina docència
+i investigació científica.
+
+</p>
+
+</div>
+
+<div class="section">
+
+<h2>Especialitats acadèmiques</h2>
+
+<ul>
+<li>Paleontologia</li>
+<li>Biologia</li>
+<li>Geologia</li>
+<li>Botànica</li>
+<li>Llatí</li>
+<li>Història Natural</li>
+</ul>
+
+</div>
+
+<div class="section">
+
+<h2>Habilitats destacades</h2>
+
+<ul>
+<li>Buscar llibres</li>
+<li>Persuasió</li>
+<li>Descobrir</li>
+<li>Psicologia</li>
+<li>Biologia</li>
+<li>Geologia</li>
+<li>Botànica</li>
+<li>Llengües clàssiques</li>
+</ul>
+
+</div>
+
+<div class="section">
+
+<h2>Contactes coneguts</h2>
+
+<ul>
+<li>Sots-oficials del seu antic regiment</li>
+<li>Diversos oficials de la 51st Highland Division</li>
+<li>Acadèmics de la Universitat de Londres</li>
+<li>La resta d'investigadors de la campanya</li>
+</ul>
+
+</div>
+
+<div class="section">
+
+<h2>Equipament i coneixements</h2>
+
+<ul>
+<li>Biblioteca acadèmica</li>
+<li>Coneixement de llengua llatina</li>
+<li>Formació científica avançada</li>
+<li>Experiència militar durant la Gran Guerra</li>
+</ul>
+
+</div>
+
+<div class="section">
+
+<h2>Campanya actual</h2>
+
+<p>
+
+Les seves competències científiques i la seva
+capacitat d'anàlisi han resultat essencials durant
+les investigacions relacionades amb la mort de
+Dion Fortune i els fenòmens ocults que envolten
+el llibre robat.
+
+</p>
+
+</div>
+
+<div class="nav">
+
+<a href="/horror-on-the-orient-express/investigadors/index.html">
+← Tornar als investigadors
+</a>
+
+|
+
+<a href="/horror-on-the-orient-express/index.html">
+Portada
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
