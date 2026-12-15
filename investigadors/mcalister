@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>John McAllister</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Georgia, serif;
+
+    background-image:url("../images/portada.jpg");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    color:#f0f0f0;
+}
+
+.overlay{
+    min-height:100vh;
+    background:rgba(0,0,0,0.75);
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:60px 0;
+}
+
+.top-section{
+
+    display:grid;
+
+    grid-template-columns:
+        350px 1fr;
+
+    gap:40px;
+
+    align-items:start;
+}
+
+.portrait{
+
+    border:2px solid #d0b36c;
+    border-radius:10px;
+
+    overflow:hidden;
+}
+
+.portrait img{
+
+    width:100%;
+    display:block;
+}
+
+.info-card{
+
+    background:rgba(20,20,20,0.80);
+
+    border:1px solid #555;
+
+    border-radius:10px;
+
+    padding:30px;
+}
+
+h1{
+
+    color:#e0d3a6;
+
+    margin-bottom:10px;
+
+    font-size:3rem;
+}
+
+.subtitle{
+
+    color:#cccccc;
+
+    font-style:italic;
+
+    margin-bottom:25px;
+}
+
+.section{
+
+    margin-top:35px;
+
+    background:rgba(20,20,20,0.80);
+
+    border:1px solid #555;
+
+    border-radius:10px;
+
+    padding:25px;
+}
+
+.section h2{
+
+    color:#e0d3a6;
+
+    margin-bottom:15px;
+}
+
+.stats{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(100px,1fr));
+
+    gap:15px;
+
+    margin-top:15px;
+}
+
+.stat{
+
+    background:rgba(0,0,0,0.35);
+
+    padding:10px;
+
+    text-align:center;
+
+    border-radius:6px;
+}
+
+.stat-name{
+
+    color:#cccccc;
+    font-size:0.9rem;
+}
+
+.stat-value{
+
+    font-size:1.4rem;
+    color:#e0d3a6;
+}
+
+.nav{
+
+    text-align:center;
+
+    margin-top:40px;
+}
+
+.nav a{
+
+    color:#e0d3a6;
+
+    text-decoration:none;
+
+    margin:0 15px;
+}
+
+.nav a:hover{
+
+    text-decoration:underline;
+}
+
+@media(max-width:900px){
+
+    .top-section{
+
+        grid-template-columns:1fr;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="container">
+
+<div class="top-section">
+
+<div class="portrait">
+
+<img src="../images/pj/mcallister.jpg"
+     alt="John McAllister">
+
+</div>
+
+<div class="info-card">
+
+<h1>John McAllister</h1>
+
+<p class="subtitle">
+Investigador Pinkerton
+</p>
+
+<p>
+
+Veterà investigador privat acostumat a seguir pistes,
+interrogar sospitosos i resoldre casos difícils.
+La seva experiència en investigacions complexes l'ha
+portat a implicar-se en els estranys esdeveniments
+relacionats amb la mort de Dion Fortune i el llibre robat.
+
+</p>
+
+<div class="stats">
+
+<div class="stat">
+<div class="stat-name">FOR</div>
+<div class="stat-value">--</div>
+</div>
+
+<div class="stat">
+<div class="stat-name">CON</div>
+<div class="stat-value">--</div>
+</div>
+
+<div class="stat">
+<div class="stat-name">DES</div>
+<div class="stat-value">--</div>
+</div>
+
+<div class="stat">
+<div class="stat-name">INT</div>
+<div class="stat-value">--</div>
+</div>
+
+<div class="stat">
+<div class="stat-name">POD</div>
+<div class="stat-value">--</div>
+</div>
+
+<div class="stat">
+<div class="stat-name">EDU</div>
+<div class="stat-value">--</div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>Coneixements i habilitats destacades</h2>
+
+<ul>
+<li>Investigació</li>
+<li>Psicologia</li>
+<li>Persuasió</li>
+<li>Armes de foc</li>
+<li>Detectar pistes</li>
+</ul>
+
+</div>
+
+<div class="section">
+
+<h2>Contactes coneguts</h2>
+
+<ul>
+<li>Abram Wilson (CID)</li>
+<li>Dr. Robert William Felkin</li>
+<li>Altres investigadors de l'expedició</li>
+</ul>
+
+</div>
+
+<div class="section">
+
+<h2>Esdeveniments destacats</h2>
+
+<ul>
+<li>Investigació de la mort de Dion Fortune.</li>
+<li>Recerca del llibre «El cant de les veus silents».</li>
+<li>Participació en les investigacions ocultistes a Londres.</li>
+</ul>
+
+</div>
+
+<div class="section">
+
+<h2>Notes personals</h2>
+
+<p>
+
+Espai reservat per afegir descobriments,
+objectes importants i anotacions de campanya.
+
+</p>
+
+</div>
+
+<div class="nav">
+
+<a href="/horror-on-the-orient-express/investigadors/index.html">
+← Tornar als investigadors
+</a>
+
+|
+
+<a href="/horror-on-the-orient-express/index.html">
+Portada
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
