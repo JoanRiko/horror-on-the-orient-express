@@ -1,16 +1,62 @@
 body {
-    background: #f0eee7;
+    background-color: #efe7d3;
+    color: #2c241b;
+    font-family: Georgia, "Times New Roman", serif;
     max-width: 1000px;
-    margin: auto;
+    margin: 0 auto;
     padding: 40px;
-    font-family: Georgia, serif;
+    line-height: 1.7;
 }
 
-.diari {
-    white-space: pre-wrap;
-    background: #faf8f1;
-    border: 1px solid #d4c9a8;
-    padding: 30px;
-    line-height: 1.7;
+h1 {
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    padding-bottom: 15px;
+    border-bottom: 3px solid #8b7355;
+    color: #3a2c1d;
+    letter-spacing: 2px;
+}
+
+.data {
+    font-size: 1.6em;
+    font-weight: bold;
+    color: #5a4430;
+    margin-top: 40px;
+    margin-bottom: 15px;
+    border-left: 6px solid #8b7355;
+    padding-left: 12px;
+}
+
+.text {
+    background-color: #faf7ee;
+    border: 1px solid #c9b89c;
     border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    white-space: pre-wrap;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.12);
+}
+
+a {
+    color: #5a4430;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 800px) {
+    body {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+
+    .data {
+        font-size: 1.3em;
+    }
 }
