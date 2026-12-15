@@ -2,25 +2,163 @@
 <html lang="ca">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Diari dels Investigadors</title>
-<link rel="stylesheet" href="../css/style.css">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Georgia, serif;
+
+    background-image:url("../images/portada.jpg");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    color:#f0f0f0;
+}
+
+.overlay{
+    min-height:100vh;
+    background:rgba(0,0,0,0.70);
+}
+
+header{
+    text-align:center;
+    padding:80px 20px 50px;
+}
+
+h1{
+    font-size:3.5rem;
+    color:#e0d3a6;
+    text-shadow:2px 2px 10px #000;
+}
+
+.subtitle{
+    margin-top:15px;
+    font-size:1.2rem;
+    font-style:italic;
+    color:#cccccc;
+}
+
+.chapters{
+    width:90%;
+    max-width:1000px;
+    margin:auto;
+    display:grid;
+    gap:20px;
+    padding-bottom:60px;
+}
+
+.chapter{
+    display:block;
+
+    text-decoration:none;
+
+    background:rgba(20,20,20,0.85);
+
+    border:1px solid #555;
+
+    padding:25px;
+
+    border-radius:10px;
+
+    color:white;
+
+    transition:0.3s;
+}
+
+.chapter:hover{
+    background:rgba(40,40,40,0.95);
+    border-color:#d0b36c;
+    transform:translateY(-3px);
+}
+
+.chapter h2{
+    color:#e0d3a6;
+    margin-bottom:10px;
+}
+
+.chapter p{
+    color:#d0d0d0;
+}
+
+.back{
+    text-align:center;
+    padding:20px 0 40px;
+}
+
+.back a{
+    color:#e0d3a6;
+    text-decoration:none;
+}
+
+.back a:hover{
+    text-decoration:underline;
+}
+
+</style>
+
 </head>
+
 <body>
+
+<div class="overlay">
+
+<header>
 
 <h1>📖 Diari dels Investigadors</h1>
 
-<p>
-Relació dels casos i esdeveniments coneguts pels investigadors.
+<p class="subtitle">
+Cròniques de les investigacions i aventures viscudes
 </p>
 
-<ul>
-    <li><a href="sessio1.html">Capítol I - El llibre robat 1</a></li>
-    <li><a href="sessio2.html">Capítol II - El llibre robat 2</a></li>
-    <li><a href="sessio3.html">Capítol III - El llibre robat 3</a></li>
-    <li><a href="sessio4.html">Capítol IV - El llibre robat 4</a></li>
-</ul>
+</header>
 
-<p><a href="../index.html">← Tornar a la portada</a></p>
+<section class="chapters">
+
+<a class="chapter" href="capitol1.html">
+    <h2>Capítol I - El llibre robat</h2>
+    <p>
+        La mort de Dion Fortune i l'encàrrec del Dr. Felkin.
+    </p>
+</a>
+
+<a class="chapter" href="capitol2.html">
+    <h2>Capítol II</h2>
+    <p>
+        Continuació de la investigació.
+    </p>
+</a>
+
+<a class="chapter" href="capitol3.html">
+    <h2>Capítol III</h2>
+    <p>
+        Nous descobriments i perills.
+    </p>
+</a>
+
+<a class="chapter" href="capitol4.html">
+    <h2>Capítol IV</h2>
+    <p>
+        Els esdeveniments més recents.
+    </p>
+</a>
+
+</section>
+
+<div class="back">
+    <a href="../index.html">← Tornar a la portada</a>
+</div>
+
+</div>
 
 </body>
 </html>
