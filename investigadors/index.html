@@ -1,4 +1,54 @@
-.characters {
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Investigadors</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Georgia, serif;
+
+    background-image:url("../images/portada.jpg");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    color:#f0f0f0;
+}
+
+.overlay{
+    min-height:100vh;
+    background:rgba(0,0,0,0.70);
+}
+
+header{
+    text-align:center;
+    padding:80px 20px 50px;
+}
+
+h1{
+    font-size:3.5rem;
+    color:#e0d3a6;
+    text-shadow:2px 2px 10px #000;
+}
+
+.subtitle{
+    margin-top:15px;
+    font-size:1.2rem;
+    font-style:italic;
+    color:#cccccc;
+}
+
+.characters{
 
     width:90%;
     max-width:1200px;
@@ -15,7 +65,7 @@
     padding-bottom:60px;
 }
 
-.character-card {
+.character-card{
 
     display:block;
 
@@ -36,7 +86,7 @@
     transition:0.3s;
 }
 
-.character-card:hover {
+.character-card:hover{
 
     background:rgba(40,40,40,0.95);
 
@@ -45,7 +95,7 @@
     transform:translateY(-5px);
 }
 
-.character-card img {
+.character-card img{
 
     width:100%;
 
@@ -56,16 +106,113 @@
     display:block;
 }
 
-.character-card h2 {
+.character-card h2{
 
     color:#e0d3a6;
 
     margin:20px 0 10px;
 }
 
-.character-card p {
+.character-card p{
 
     color:#cccccc;
 
     padding:0 15px 20px 15px;
 }
+
+.back{
+    text-align:center;
+    padding:20px 0 40px;
+}
+
+.back a{
+    color:#e0d3a6;
+    text-decoration:none;
+}
+
+.back a:hover{
+    text-decoration:underline;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<header>
+
+<h1>🕵️ Investigadors</h1>
+
+<p class="subtitle">
+Fitxes dels personatges jugadors
+</p>
+
+</header>
+
+<section class="characters">
+
+<a class="character-card"
+   href="/horror-on-the-orient-express/investigadors/mcallister.html">
+
+    <img src="../images/mcallister.jpg"
+         alt="John McAllister">
+
+    <h2>John McAllister</h2>
+
+    <p>Periodista i investigador</p>
+
+</a>
+
+<a class="character-card"
+   href="/horror-on-the-orient-express/investigadors/mcduff.html">
+
+    <img src="../images/mcduff.jpg"
+         alt="Martin McDuff">
+
+    <h2>Martin McDuff</h2>
+
+    <p>Investigador</p>
+
+</a>
+
+<a class="character-card"
+   href="/horror-on-the-orient-express/investigadors/lysaght.html">
+
+    <img src="../images/lysaght.jpg"
+         alt="John Arthur Constantine Lysaght">
+
+    <h2>John A. C. Lysaght</h2>
+
+    <p>Home de negocis</p>
+
+</a>
+
+<a class="character-card"
+   href="/horror-on-the-orient-express/investigadors/juliet.html">
+
+    <img src="../images/juliet.jpg"
+         alt="Juliet Crawford">
+
+    <h2>Juliet Crawford</h2>
+
+    <p>Investigadora</p>
+
+</a>
+
+</section>
+
+<div class="back">
+
+<a href="/horror-on-the-orient-express/index.html">
+← Tornar a la portada
+</a>
+
+</div>
+
+</div>
+
+</body>
+</html>
