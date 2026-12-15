@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>John McAllister</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Georgia, serif;
+
+    background-image:url("../images/portada.jpg");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    color:#f0f0f0;
+}
+
+.overlay{
+    min-height:100vh;
+    background:rgba(0,0,0,0.75);
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:60px 0;
+}
+
+.top-section{
+
+    display:grid;
+
+    grid-template-columns:
+        350px 1fr;
+
+    gap:40px;
+
+    align-items:start;
+}
+
+.portrait{
+
+    border:2px solid #d0b36c;
+    border-radius:10px;
+
+    overflow:hidden;
+}
+
+.portrait img{
+
+    width:100%;
+    display:block;
+}
+
+.info-card{
+
+    background:rgba(20,20,20,0.80);
+
+    border:1px solid #555;
+
+    border-radius:10px;
+
+    padding:30px;
+}
+
+h1{
+
+    color:#e0d3a6;
+
+    margin-bottom:10px;
+
+    font-size:3rem;
+}
+
+.subtitle{
+
+    color:#cccccc;
+
+    font-style:italic;
+
+    margin-bottom:25px;
+}
+
+.section{
+
+    margin-top:35px;
+
+    background:rgba(20,20,20,0.80);
+
+    border:1px solid #555;
+
+    border-radius:10px;
+
+    padding:25px;
+}
+
+.section h2{
+
+    color:#e0d3a6;
+
+    margin-bottom:15px;
+}
+
+.stats{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(100px,1fr));
+
+    gap:15px;
+
+    margin-top:15px;
+}
+
+.stat{
+
+    background:rgba(0,0,0,0.35);
+
+    padding:10px;
+
+    text-align:center;
+
+    border-radius:6px;
+}
+
+.stat-name{
+
+    color:#cccccc;
+    font-size:0.9rem;
+}
+
+.stat-value{
+
+    font-size:1.4rem;
+    color:#e0d3a6;
+}
+
+.nav{
+
+    text-align:center;
+
+    margin-top:40px;
+}
+
+.nav a{
+
+    color:#e0d3a6;
+
+    text-decoration:none;
+
+    margin:0 15px;
+}
+
+.nav a:hover{
+
+    text-decoration:underline;
+}
+
+@media(max-width:900px){
+
+    .top-section{
+
+        grid-template-columns:1fr;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="container">
+
+<div class="top-section">
+
+<div class="portrait">
+
+<img src="../images/pj/lysaght.webp"
+     alt="John Arthur Constantine Lysaght">
+
+</div>
+
+<div class="info-card">
+
+<h1>John Arthur Constantine Lysaght</h1>
+
+<p class="subtitle">
+Empresari i antic oficial dels Royal Fusiliers
+</p>
+
+<p>
+
+Membre d'una família acomodada de Bristol,
+educat a la prestigiosa Harrow School i posteriorment
+a la Universitat de Sheffield.
+
+Durant la Gran Guerra va servir com a tinent
+del 25th Battalion dels Royal Fusiliers,
+rebent la Military Cross per les seves accions
+durant el conflicte.
+
+Elegant, cultivat i amb excel·lents contactes
+socials, és un home acostumat a moure's entre
+els cercles de poder, els negocis i les societats
+privades de la Gran Bretanya de postguerra.
+
+</p>
+
+<div class="stats">
+
+<div class="stat"><div class="stat-name">FOR</div><div class="stat-value">55</div></div>
+<div class="stat"><div class="stat-name">CON</div><div class="stat-value">60</div></div>
+<div class="stat"><div class="stat-name">TAM</div><div class="stat-value">45</div></div>
+<div class="stat"><div class="stat-name">DES</div><div class="stat-value">60</div></div>
+<div class="stat"><div class="stat-name">APA</div><div class="stat-value">55</div></div>
+<div class="stat"><div class="stat-name">INT</div><div class="stat-value">70</div></div>
+<div class="stat"><div class="stat-name">POD</div><div class="stat-value">70</div></div>
+<div class="stat"><div class="stat-name">EDU</div><div class="stat-value">74</div></div>
+<div class="stat"><div class="stat-name">SAN</div><div class="stat-value">70</div></div>
+<div class="stat"><div class="stat-name">PV</div><div class="stat-value">13/21</div></div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>Dades personals</h2>
+
+<ul>
+<li>Edat: 31 anys</li>
+<li>Lloc de naixement: Bristol</li>
+<li>Residència: Bristol</li>
+<li>Jugador: Julio</li>
+<li>Condecoració: Military Cross</li>
+</ul>
+
+</div>
+
+<div class="section">
+
+<h2>Historial</h2>
+
+<p>
+
+Nascut el 13 d'octubre de 1890 a Bristol.
+Va cursar estudis a Harrow School entre 1903 i 1908,
+una de les institucions educatives més prestigioses
+d'Anglaterra.
+
+Posteriorment estudià a la Universitat de Sheffield.
+Abans de la guerra treballà com a responsable comercial
+a l'estranger.
+
+L'any 1916 fou mobilitzat i serví com a oficial
+al 25th Royal Fusiliers, participant en el conflicte
+fins al final de la guerra.
+
+</p>
+
+</div>
+
+<div class="section">
+
+<h2>Especialitats</h2>
+
+<ul>
+<li>Negocis i comerç internacional</li>
+<li>Dret</li>
+<li>Comptabilitat</li>
+<li>Persuasió</li>
+<li>Psicologia</li>
+<li>Cercles socials d'alt nivell</li>
+</ul>
+
+</div>
+
+<div class="section">
+
+<h2>Habilitats destacades</h2>
+
+<ul>
+<li>Persuasió</li>
+<li>Encant</li>
+<li>Psicologia</li>
+<li>Dret</li>
+<li>Comptabilitat</li>
+<li>Buscar llibres</li>
+<li>Descobrir</li>
+<li>Francès</li>
+</ul>
+
+</div>
+
+<div class="section">
+
+<h2>Armes i equipament</h2>
+
+<ul>
+<li>Revolver calibre .32</li>
+<li>Experiència militar com a oficial</li>
+<li>Contactes comercials internacionals</li>
+<li>Accés a clubs i cercles exclusius</li>
+</ul>
+
+</div>
+
+<div class="section">
+
+<h2>Contactes coneguts</h2>
+
+<ul>
+<li>Antics companys dels Royal Fusiliers</li>
+<li>Veterans de guerra</li>
+<li>Empresaris britànics</li>
+<li>Membres de clubs privats de cavallers</li>
+<li>La resta d'investigadors de la campanya</li>
+</ul>
+
+</div>
+
+<div class="section">
+
+<h2>Campanya actual</h2>
+
+<p>
+
+La seva influència social i la seva xarxa de contactes
+han resultat fonamentals per accedir a informació,
+cercles privats i personatges influents relacionats
+amb la investigació del llibre robat i la mort de
+Dion Fortune.
+
+</p>
+
+</div>
+
+<div class="nav">
+
+<a href="/horror-on-the-orient-express/investigadors/index.html">
+← Tornar als investigadors
+</a>
+
+|
+
+<a href="/horror-on-the-orient-express/index.html">
+Portada
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
