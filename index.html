@@ -1,13 +1,164 @@
-<h1 style="text-align:center;">Horror on the Orient Express</h1>
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<img src="images/constantinopla.png"
-     alt="Orient Express arribant a Constantinoble"
-     style="width:25%;max-width:1200px;display:block;margin:auto;">
+<title>Campanya de Call of Cthulhu</title>
 
-<h2>Diari de la Campanya</h2>
-<ul>
-    <li><a href="sessio1.html">Sessió 1 - El llibre robat 1</a></li>
-    <li><a href="sessio2.html">Sessió 2 - El llibre robat 2</a></li>
-    <li><a href="sessio3.html">Sessió 3 - El llibre robat 3</a></li>
-    <li><a href="sessio4.html">Sessió 4 - El llibre robat 4</a></li>
-</ul>
+<style>
+
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background-color: #111;
+    color: #ddd;
+}
+
+header {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero-image {
+    width: 80%;
+    max-width: 1000px;
+    height: auto;
+    border: 2px solid #555;
+    border-radius: 10px;
+}
+
+h1 {
+    margin-top: 25px;
+    color: #e0d3a6;
+    font-size: 3rem;
+}
+
+.subtitle {
+    font-style: italic;
+    color: #bbb;
+    margin-bottom: 40px;
+}
+
+.sections {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    padding-bottom: 50px;
+}
+
+.card {
+    background-color: #1e1e1e;
+    border: 1px solid #444;
+    border-radius: 12px;
+    padding: 25px;
+    text-decoration: none;
+    color: #ddd;
+    transition: 0.3s;
+}
+
+.card:hover {
+    background-color: #2a2a2a;
+    transform: translateY(-4px);
+    border-color: #c7b37a;
+}
+
+.card h2 {
+    margin-top: 0;
+    color: #e0d3a6;
+}
+
+.card p {
+    color: #bdbdbd;
+    line-height: 1.5;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #777;
+    font-size: 0.9rem;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<img src="imatges/constantinopla.png"
+     alt="Orient Express"
+     class="hero-image">
+
+<h1>Campanya de Call of Cthulhu</h1>
+
+<p class="subtitle">
+Arxiu dels investigadors
+</p>
+
+</header>
+
+<main class="sections">
+
+<a href="diari/index.html" class="card">
+    <h2>📖 Diari dels Investigadors</h2>
+    <p>
+        Relat complet de les sessions de joc,
+        ordenades per capítols i casos investigats.
+    </p>
+</a>
+
+<a href="investigadors/index.html" class="card">
+    <h2>🕵️ Investigadors</h2>
+    <p>
+        Fitxes resum dels personatges jugadors,
+        contactes i informació rellevant.
+    </p>
+</a>
+
+<a href="pnj/index.html" class="card">
+    <h2>👤 Personatges No Jugadors</h2>
+    <p>
+        Aliats, sospitosos, testimonis i enemics
+        trobats durant la investigació.
+    </p>
+</a>
+
+<a href="cronologia/index.html" class="card">
+    <h2>📅 Cronologia</h2>
+    <p>
+        Línia temporal dels esdeveniments coneguts
+        pels investigadors.
+    </p>
+</a>
+
+<a href="documents/index.html" class="card">
+    <h2>📜 Documents</h2>
+    <p>
+        Cartes, articles de diari, fotografies,
+        informes i altres pistes.
+    </p>
+</a>
+
+<a href="llocs/index.html" class="card">
+    <h2>🗺️ Llocs</h2>
+    <p>
+        Ciutats, edificis i ubicacions visitades
+        durant la campanya.
+    </p>
+</a>
+
+</main>
+
+<footer>
+
+Campanya privada de Call of Cthulhu
+
+</footer>
+
+</body>
+</html>
