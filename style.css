@@ -1,34 +1,16 @@
 body {
-    background-color: #e8dcc0;
-    color: #2b2118;
-    font-family: "Georgia", "Times New Roman", serif;
-    max-width: 900px;
-    margin: 40px auto;
-    padding: 30px;
-    line-height: 1.6;
-}
-
-h1 {
-    text-align: center;
-    border-bottom: 3px solid #6b4e2e;
-    padding-bottom: 10px;
-    margin-bottom: 30px;
-    letter-spacing: 2px;
+    background: #f0eee7;
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px;
+    font-family: Georgia, serif;
 }
 
 .diari {
-    background-color: #f4ecd8;
-    padding: 25px;
-    border: 1px solid #b89b72;
-    box-shadow: 4px 4px 12px rgba(0,0,0,0.25);
     white-space: pre-wrap;
-    font-size: 1.05em;
-}
-
-a {
-    color: #5a2d0c;
-}
-
-a:hover {
-    color: #8b4513;
+    background: #faf8f1;
+    border: 1px solid #d4c9a8;
+    padding: 30px;
+    line-height: 1.7;
+    border-radius: 8px;
 }
