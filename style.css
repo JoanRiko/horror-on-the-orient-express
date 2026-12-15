@@ -10,3 +10,7 @@ h1 {
 p {
     color: darkgreen;
 }
+.diari {
+    white-space: pre-wrap;
+    line-height: 1.5;
+}
