@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personatges No Jugadors</title>
+
+    <link rel="stylesheet" href="../style.css">
+
+    <style>
+        .npc-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .npc-card {
+            text-decoration: none;
+            color: inherit;
+            text-align: center;
+            transition: transform 0.2s ease;
+        }
+
+        .npc-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .npc-card img {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+
+            border: 2px solid #444;
+            border-radius: 6px;
+
+            background-color: #111;
+        }
+
+        .npc-card h3 {
+            margin: 0.75rem 0 0.25rem 0;
+            font-size: 1rem;
+        }
+
+        .npc-card p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 2rem;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Personatges No Jugadors</h1>
+
+        <p>
+            Les ombres de l'Orient Express estan plenes de rostres familiars i desconeguts.
+            Alguns ajudaran els investigadors. D'altres els conduiran cap al desastre.
+            Alguns poden fer les dues coses.
+        </p>
+    </header>
+
+    <main>
+
+        <section class="npc-gallery">
+
+            <div class="npc-card">
+                <img src="../images/npc/abram-wilson.webp"
+                     alt="Abram Wilson">
+
+                <h3>Abram Wilson</h3>
+
+                <p>Policia</p>
+            </div>
+
+            <div class="npc-card">
+                <img src="../images/npc/samuel-hartman.webp"
+                     alt="Samuel Hartman">
+
+                <h3>Samuel Hartman</h3>
+
+                <p>Forense</p>
+            </div>
+
+        </section>
+
+        <a class="back-link" href="../index.html">
+            ← Tornar a la pàgina principal
+        </a>
+
+    </main>
+
+</body>
+</html>
