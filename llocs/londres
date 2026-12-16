@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Londres - Guia del Viatger</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="hero">
+    <div class="hero-content">
+        <h1>Londres</h1>
+        <p>Guia del Viatger · Horror on the Orient Express</p>
+    </div>
+</header>
+
+<main class="container">
+
+    <section>
+        <h2>📍 Ubicació</h2>
+        <p>
+            Londres es troba a la vora del riu Tàmesi.
+        </p>
+    </section>
+
+    <section>
+        <h2>🏛️ Descripció</h2>
+        <p>
+            Londres és la capital de les Illes Britàniques i la ciutat més gran del Regne Unit,
+            així com el cor financer d'Anglaterra. Malauradament, la influència de modes
+            estrangeres està substituint l'arquitectura londinenca tradicional,
+            caracteritzada pels espais amplis i tranquils i les llargues línies contínues,
+            fet que ha provocat una proliferació de noves edificacions innecessàriament
+            ornamentades. El Palau de Buckingham, per exemple, és un dels edificis més
+            representatius de la ciutat.
+        </p>
+    </section>
+
+    <section>
+        <h2>🧳 Consells per al viatger</h2>
+
+        <p>
+            El visitant de Londres ha de mantenir-se alerta davant dels carteristes i
+            impostors, figures molt comunes en aquesta vasta metròpoli.
+        </p>
+
+        <p>
+            També és recomanable extremar les precaucions en travessar el carrer,
+            generalment ple de gent, o en pujar i baixar dels òmnibus.
+            Els barris més pobres s'han d'evitar després de la posta de sol.
+        </p>
+
+        <p>
+            A Londres, l'hora adequada per fer visites és entre les 16.00 i les 18.00 hores,
+            mentre que les classes altes sopen entre les 19.30 i les 21.00 hores.
+        </p>
+
+        <p>
+            Els impostos sobre els licors i el tabac són considerables, però les petites
+            quantitats n'estan exemptes sempre que es declarin a l'agent de duanes.
+            Les xocolates i els dolços de tota mena també estan subjectes a impostos.
+        </p>
+    </section>
+
+    <section>
+        <h2>🏨 Hotels</h2>
+
+        <p>
+            Els millors hotels del West End londinenc són el <strong>Ritz</strong>, un
+            sumptuós establiment a la cantonada de Piccadilly amb Arlington Street;
+            el luxosament decorat <strong>Claridge's</strong> (Grosvenor Square),
+            el principal hotel del West End; i el magnífic <strong>Carlton</strong>,
+            a la cantonada de Pall Mall amb Haymarket.
+        </p>
+
+        <p>
+            Els restaurants d'aquests hotels acostumen a exigir vestit formal.
+        </p>
+
+        <p>
+            El <strong>Midland Grand</strong>, situat a l'estació de St. Pancras,
+            és un gran hotel ferroviari amb preus raonables.
+        </p>
+    </section>
+
+    <section>
+        <h2>💷 Moneda</h2>
+
+        <p>
+            El sistema monetari britànic és un dels pocs d'Europa que no es basa en el sistema decimal.
+            Les seves unitats són la lliura, el xíling, el penic, la mitja corona i el florí.
+        </p>
+
+        <p>
+            Una lliura esterlina (£) equival a vint xílings (s), mentre que cada xíling val
+            dotze penics (d). Un florí val dos xílings i una mitja corona val dos xílings i
+            sis penics, mentre que una lliura equival a 240 penics.
+        </p>
+    </section>
+
+    <section>
+        <h2>⭐ Llocs d'interès</h2>
+
+        <article>
+            <h3>El Museu Britànic i la seva Biblioteca</h3>
+            <p><em>(The British Museum and Library)</em></p>
+
+            <p>
+                La famosa Sala de Lectura de la biblioteca conserva llibres il·luminats,
+                manuscrits famosos, cartes, incunables i altres llibres antics.
+                Entre els seus nombrosos tresors hi ha una de les primeres històries
+                de Charlotte Brontë, escrita amb una lletra tan diminuta que resulta
+                il·legible a simple vista.
+            </p>
+
+            <p>
+                Els estudiosos interessats a utilitzar la Sala de Lectura han de ser
+                membres de la noblesa britànica, disposar d'una carta de recomanació
+                d'alguna institució acadèmica o presentar al director de la biblioteca
+                una declaració de necessitat específica.
+            </p>
+
+            <p>
+                El procés d'estudi de les sol·licituds d'accés pot durar diversos dies
+                o fins i tot setmanes.
+            </p>
+        </article>
+
+        <article>
+            <h3>El Museu Victoria and Albert</h3>
+            <p><em>(The Victoria and Albert Museum)</em></p>
+
+            <p>
+                El Victoria and Albert és un dels museus més fascinants del món.
+                Aquí es poden estudiar les obres més famoses d'arquitectura,
+                ebenisteria, metal·lúrgia, joieria, brodat, ceràmica i vidre,
+                tant en originals com en reproduccions.
+            </p>
+
+            <p>
+                Algunes de les estàtues més destacades de la col·lecció són la
+                Venus de Milo, Laocoont i els seus fills, les Moires d'Elgin,
+                El Faune de Marbre i el David de Miquel Àngel.
+            </p>
+
+            <p>
+                El museu està excel·lentment organitzat i disposa d'ascensors gratuïts
+                fins a totes les plantes.
+            </p>
+        </article>
+
+        <article>
+            <h3>Catedral de Sant Pau</h3>
+            <p><em>(St Paul's Cathedral)</em></p>
+
+            <p>
+                Els londinencs senten per Sant Pau un afecte que ni tan sols arriba
+                a despertar la venerable Abadia de Westminster.
+            </p>
+
+            <p>
+                A l'interior de la catedral es commemoren soldats, mariners i artistes
+                anglesos. Sir Christopher Wren, Turner, Reynolds, Nelson i Wellington
+                reposen a la seva cripta.
+            </p>
+
+            <p>
+                Les finestres superiors de la cúpula ofereixen una magnífica panoràmica
+                de Londres.
+            </p>
+
+            <p>
+                L'accés a la catedral és gratuït, tot i que l'entrada a la cripta costa un xíling.
+            </p>
+        </article>
+
+        <article>
+            <h3>La Torre de Londres</h3>
+            <p><em>(The Tower of London)</em></p>
+
+            <p>
+                La Torre de Londres és un antic laberint d'edificis i portals,
+                cases velles, racons enigmàtics i muralles de tres metres d'alçada
+                amb vista sobre el riu, tot plegat custodiat per corbs d'aspecte solemne
+                i plomatge brillant.
+            </p>
+
+            <p>
+                Durant segles va ser la presó dels enemics de la Corona,
+                i nombroses ànimes, tant il·lustres com infames,
+                hi van afrontar el seu destí final.
+            </p>
+
+            <p>
+                L'armeria conté espases i pistoles de totes les nacions,
+                així com reproduccions romàntiques de cavallers cuirassats.
+            </p>
+
+            <p>
+                L'entrada costa sis penics i inclou la visita a les sales
+                de les joies i les armadures.
+            </p>
+        </article>
+
+    </section>
+
+    <nav class="seccio-nav">
+        <a href="index.html">← Tornar a la Guia del Viatger</a>
+    </nav>
+
+</main>
+
+</body>
+</html>
