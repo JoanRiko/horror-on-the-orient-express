@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Documents</title>
+
+    <!-- CSS general de la web -->
+    <link rel="stylesheet" href="../style.css">
+
+    <style>
+        /* ==================================================
+           PÀGINA DE DOCUMENTS
+           ================================================== */
+
+        .documents-page {
+            width: min(1200px, calc(100% - 2rem));
+            margin: 0 auto;
+            padding: 2rem 0 4rem;
+        }
+
+        .documents-header {
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .documents-header h1 {
+            margin: 0 0 0.75rem;
+        }
+
+        .documents-header p {
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 1.5rem;
+            color: inherit;
+            text-decoration: none;
+            opacity: 0.8;
+        }
+
+        .back-link:hover,
+        .back-link:focus-visible {
+            opacity: 1;
+            text-decoration: underline;
+        }
+
+
+        /* ==================================================
+           GALERIA
+           ================================================== */
+
+        .documents-gallery {
+            display: grid;
+
+            /*
+             * Les targetes són més grans que les dels NPCs,
+             * perquè els documents han de poder reconèixer-se.
+             */
+            grid-template-columns:
+                repeat(auto-fill, minmax(240px, 1fr));
+
+            gap: 2rem;
+            align-items: start;
+        }
+
+        .document-card {
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+
+            padding: 0;
+            border: 1px solid rgba(112, 82, 50, 0.45);
+            border-radius: 4px;
+
+            color: inherit;
+            background: rgba(245, 236, 214, 0.08);
+
+            font: inherit;
+            text-align: left;
+            cursor: pointer;
+
+            box-shadow:
+                0 4px 12px rgba(0, 0, 0, 0.18);
+
+            transition:
+                transform 160ms ease,
+                box-shadow 160ms ease,
+                border-color 160ms ease;
+        }
+
+        .document-card:hover {
+            transform: translateY(-4px);
+
+            border-color: rgba(139, 101, 60, 0.85);
+
+            box-shadow:
+                0 9px 22px rgba(0, 0, 0, 0.27);
+        }
+
+        .document-card:focus-visible {
+            outline: 3px solid #9a6f3a;
+            outline-offset: 4px;
+        }
+
+        .document-preview {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            width: 100%;
+            height: 330px;
+            padding: 1rem;
+
+            background:
+                radial-gradient(
+                    circle at center,
+                    rgba(255, 255, 255, 0.09),
+                    rgba(0, 0, 0, 0.13)
+                );
+        }
+
+        .document-preview img {
+            display: block;
+
+            width: 100%;
+            height: 100%;
+
+            /*
+             * Important: el document es mostra complet.
+             * No es retalla per omplir la targeta.
+             */
+            object-fit: contain;
+
+            filter: drop-shadow(
+                0 5px 7px rgba(0, 0, 0, 0.36)
+            );
+        }
+
+        .document-information {
+            padding: 1rem 1.1rem 1.15rem;
+            text-align: center;
+        }
+
+        .document-information h2 {
+            margin: 0;
+            font-size: 1.15rem;
+            line-height: 1.3;
+        }
+
+        .document-information p {
+            margin: 0.35rem 0 0;
+            font-size: 0.9rem;
+            opacity: 0.75;
+        }
+
+
+        /* ==================================================
+           VISOR MODAL
+           ================================================== */
+
+        .document-dialog {
+            width: min(1200px, calc(100% - 2rem));
+            max-width: none;
+            height: min(92vh, 950px);
+            max-height: none;
+
+            padding: 0;
+            border: 1px solid rgba(185, 150, 100, 0.7);
+            border-radius: 5px;
+
+            color: #eee5d3;
+            background: #171513;
+
+            box-shadow:
+                0 20px 60px rgba(0, 0, 0, 0.8);
+        }
+
+        .document-dialog::backdrop {
+            background: rgba(0, 0, 0, 0.88);
+            backdrop-filter: blur(3px);
+        }
+
+        .dialog-layout {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            min-height: 0;
+        }
+
+        .dialog-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+
+            flex: 0 0 auto;
+
+            padding: 0.75rem 1rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+
+            background: #211e1a;
+        }
+
+        .dialog-title {
+            min-width: 0;
+            margin: 0;
+            flex: 1;
+
+            overflow: hidden;
+            font-size: 1.05rem;
+            line-height: 1.3;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .dialog-actions {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+        }
+
+        .dialog-open-original,
+        .dialog-close {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+
+            min-height: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 3px;
+
+            color: inherit;
+            background: transparent;
+
+            font: inherit;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .dialog-open-original {
+            padding: 0.45rem 0.85rem;
+            font-size: 0.9rem;
+        }
+
+        .dialog-close {
+            width: 40px;
+            padding: 0;
+
+            font-size: 1.8rem;
+            line-height: 1;
+        }
+
+        .dialog-open-original:hover,
+        .dialog-close:hover {
+            border-color: rgba(255, 255, 255, 0.75);
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .dialog-open-original:focus-visible,
+        .dialog-close:focus-visible {
+            outline: 3px solid #c99754;
+            outline-offset: 2px;
+        }
+
+        .dialog-image-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            flex: 1 1 auto;
+            min-height: 0;
+
+            padding: 1rem;
+            overflow: auto;
+
+            background:
+                radial-gradient(
+                    circle at center,
+                    #292622 0%,
+                    #12110f 75%
+                );
+        }
+
+        .dialog-image {
+            display: block;
+
+            width: auto;
+            max-width: 100%;
+            height: auto;
+            max-height: 100%;
+
+            object-fit: contain;
+
+            box-shadow:
+                0 8px 26px rgba(0, 0, 0, 0.65);
+        }
+
+
+        /* ==================================================
+           MÒBILS
+           ================================================== */
+
+        @media (max-width: 600px) {
+            .documents-page {
+                width: min(100% - 1rem, 1200px);
+                padding-top: 1rem;
+            }
+
+            .documents-gallery {
+                grid-template-columns:
+                    repeat(auto-fill, minmax(155px, 1fr));
+
+                gap: 1rem;
+            }
+
+            .document-preview {
+                height: 230px;
+                padding: 0.65rem;
+            }
+
+            .document-information {
+                padding: 0.8rem;
+            }
+
+            .document-information h2 {
+                font-size: 1rem;
+            }
+
+            .document-dialog {
+                width: calc(100% - 0.5rem);
+                height: 96vh;
+            }
+
+            .dialog-header {
+                gap: 0.5rem;
+                padding: 0.55rem;
+            }
+
+            .dialog-open-original {
+                padding: 0.4rem 0.6rem;
+                font-size: 0.8rem;
+            }
+
+            .dialog-image-container {
+                padding: 0.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="documents-page">
+
+        <a href="../index.html" class="back-link">
+            ← Tornar a l'inici
+        </a>
+
+        <header class="documents-header">
+            <h1>Documents</h1>
+
+            <p>
+                Documents, cartes, diaris i altres vestigis
+                descoberts durant la investigació.
+            </p>
+        </header>
+
+        <section
+            class="documents-gallery"
+            aria-label="Documents descoberts"
+        >
+
+            <!-- DOCUMENT 1: EL MIRALL -->
+
+            <button
+                type="button"
+                class="document-card"
+                data-image="../images/documents/el-mirall.jpg"
+                data-title="El mirall"
+                aria-label="Obrir el document El mirall"
+            >
+                <span class="document-preview">
+                    <img
+                        src="../images/documents/el-mirall.jpg"
+                        alt="Miniatura del document El mirall"
+                    >
+                </span>
+
+                <span class="document-information">
+                    <h2>El mirall</h2>
+                </span>
+            </button>
+
+
+            <!-- DOCUMENT 2: LONDON GAZETTE -->
+
+            <button
+                type="button"
+                class="document-card"
+                data-image="../images/documents/london-gazatte.webp"
+                data-title="London Gazette"
+                aria-label="Obrir el document London Gazette"
+            >
+                <span class="document-preview">
+                    <img
+                        src="../images/documents/london-gazatte.webp"
+                        alt="Miniatura del document London Gazette"
+                        loading="lazy"
+                    >
+                </span>
+
+                <span class="document-information">
+                    <h2>London Gazette</h2>
+                </span>
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <!-- VISOR DEL DOCUMENT -->
+
+    <dialog
+        id="document-dialog"
+        class="document-dialog"
+        aria-labelledby="dialog-title"
+    >
+        <div class="dialog-layout">
+
+            <header class="dialog-header">
+
+                <h2 id="dialog-title" class="dialog-title">
+                    Document
+                </h2>
+
+                <div class="dialog-actions">
+
+                    <a
+                        id="dialog-open-original"
+                        class="dialog-open-original"
+                        href="#"
+                        target="_blank"
+                        rel="noopener"
+                    >
+                        Obrir l'original
+                    </a>
+
+                    <button
+                        id="dialog-close"
+                        class="dialog-close"
+                        type="button"
+                        aria-label="Tancar el document"
+                    >
+                        ×
+                    </button>
+
+                </div>
+
+            </header>
+
+            <div class="dialog-image-container">
+                <img
+                    id="dialog-image"
+                    class="dialog-image"
+                    src=""
+                    alt=""
+                >
+            </div>
+
+        </div>
+    </dialog>
+
+
+    <script>
+        const documentDialog =
+            document.getElementById("document-dialog");
+
+        const dialogImage =
+            document.getElementById("dialog-image");
+
+        const dialogTitle =
+            document.getElementById("dialog-title");
+
+        const dialogOpenOriginal =
+            document.getElementById("dialog-open-original");
+
+        const dialogClose =
+            document.getElementById("dialog-close");
+
+        const documentCards =
+            document.querySelectorAll(".document-card");
+
+
+        /*
+         * Obre el visor amb el document seleccionat.
+         */
+        documentCards.forEach((card) => {
+            card.addEventListener("click", () => {
+                const imageSource = card.dataset.image;
+                const imageTitle = card.dataset.title;
+
+                dialogImage.src = imageSource;
+                dialogImage.alt =
+                    "Document ampliat: " + imageTitle;
+
+                dialogTitle.textContent = imageTitle;
+
+                dialogOpenOriginal.href = imageSource;
+                dialogOpenOriginal.setAttribute(
+                    "aria-label",
+                    "Obrir la imatge original de " + imageTitle
+                );
+
+                documentDialog.showModal();
+            });
+        });
+
+
+        /*
+         * Botó de tancament.
+         */
+        dialogClose.addEventListener("click", () => {
+            documentDialog.close();
+        });
+
+
+        /*
+         * Tanca el visor quan es prem sobre el fons exterior.
+         */
+        documentDialog.addEventListener("click", (event) => {
+            const dialogRectangle =
+                documentDialog.getBoundingClientRect();
+
+            const clickInsideDialog =
+                event.clientX >= dialogRectangle.left &&
+                event.clientX <= dialogRectangle.right &&
+                event.clientY >= dialogRectangle.top &&
+                event.clientY <= dialogRectangle.bottom;
+
+            if (!clickInsideDialog) {
+                documentDialog.close();
+            }
+        });
+
+
+        /*
+         * Buida la imatge quan es tanca el visor.
+         * Això evita conservar una imatge gran en memòria
+         * quan el visor ja no està obert.
+         */
+        documentDialog.addEventListener("close", () => {
+            dialogImage.src = "";
+            dialogImage.alt = "";
+        });
+    </script>
+
+</body>
+</html>
