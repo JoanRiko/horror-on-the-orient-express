@@ -3,40 +3,99 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Llocs - Horror on the Orient Express</title>
-    <link rel="stylesheet" href="../css/style.css">
+    <title>Llocs</title>
+
+    <link rel="stylesheet" href="../style.css">
+
+    <style>
+        .npc-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .npc-card {
+            text-decoration: none;
+            color: inherit;
+            text-align: center;
+            transition: transform 0.2s ease;
+        }
+
+        .npc-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .npc-card img {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+
+            border: 2px solid #444;
+            border-radius: 6px;
+
+            background-color: #111;
+        }
+
+        .npc-card h3 {
+            margin: 0.75rem 0 0.25rem 0;
+            font-size: 1rem;
+        }
+
+        .npc-card p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 2rem;
+            text-decoration: none;
+        }
+    </style>
 </head>
+
 <body>
 
-<header class="hero">
-    <div class="hero-content">
-        <h1>🗺️ Llocs</h1>
+    <header>
+        <h1>Llocs</h1>
+
         <p>
-            Ciutats, monuments i indrets destacats visitats pels investigadors
-            durant els seus viatges per Europa i l'Orient.
+            Des de les boires de Londres fins als minarets de Constantinoble,
+            els investigadors recorreran Europa seguint les petjades d'un
+            antic horror que desperta novament.
         </p>
-    </div>
-</header>
+    </header>
 
-<main class="container">
+    <main>
 
-    <div class="npc-grid">
+        <section class="npc-gallery">
 
-        <a href="londres.html" class="npc-card">
+            <a href="londres.html" class="npc-card">
+                <img src="../images/llocs/londres.webp"
+                     alt="Londres">
 
-            <img src="../imatges/llocs/londres.webp"
-                 alt="Londres">
+                <h3>Londres</h3>
 
-            <div class="npc-info">
-                <h2>Londres</h2>
                 <p>Capital de l'Imperi Britànic</p>
-            </div>
+            </a>
 
+            <!-- Properament:
+            <a href="paris.html" class="npc-card">
+                <img src="../images/llocs/paris.webp" alt="París">
+                <h3>París</h3>
+                <p>La ciutat de la llum</p>
+            </a>
+            -->
+
+        </section>
+
+        <a class="back-link" href="../index.html">
+            ← Tornar a la pàgina principal
         </a>
 
-    </div>
-
-</main>
+    </main>
 
 </body>
 </html>
